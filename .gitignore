@@ -1,0 +1,51 @@
+# Python cache/build files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE/editor settings
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment/config files
+.env
+.env.*
+
+# Raw PicoQuant/TCSPC data files can be very large
+*.pt3
+*.ptu
+*.ht3
+*.pt2
+*.t3r
+*.t2r
+
+# Generated analysis outputs
+pt3_reconvolution_pipeline_outputs/
+outputs/
+results/
+result/
+结果/
+**/结果/
+*.png
+*.csv
+*.log
+
+# Keep optional example data/docs if you add them later
+!examples/
+!examples/**/*
+!docs/
+!docs/**/*
